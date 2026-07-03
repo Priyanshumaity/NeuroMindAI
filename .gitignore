@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Personal data
+brain.json
+long_memory.json
+response.mp3
+
+# Face database (optional if it contains personal photos)
+database/faces/*.jpg
